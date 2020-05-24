@@ -19,6 +19,6 @@ A footprint is a collection of though-holes and/or surface-mount pads that match
 2. Customed made Symbol and footprint 
 In the process of schematics design the designer might find a component that is not available in the libraries and the internet, sometimes customers use a dedicated and unique component. In such kind of scenarios, the PCB designer needs to create a symbol and footprint manually for those specific components using the help of component DATASHEET. 
 
-![](Images/Addis_Arduino_Schematics.png)
+![](Images/Addis_Arduino_Schematics.PNG)
 
 ### Using Altium Designer and Proteus

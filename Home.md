@@ -1,7 +1,7 @@
 # Printed Circuit Board - Addis Arduino 
 
 Addis Arduino is designed in Addis PCB Design LLC and I led and co-build in the product. Addis Arduino is a clone version of Arduino Uno but at a cheap price, we have able to reduce the cost by 33% in Ethiopia. Some Arduino has 2 layer design which might reduce the quality of the product on a long term plan. Our Addis Arduino has 4 layers and so way robust and quality comparing to 2-layer designers. 
-
+![Addis Arduino](https://github.com/Ambasa/PCB/blob/master/Images/Addis_Arduino_Front.jpg)
 ## Schematics Design of Addis Arduino 
 The logical design of the required circuitry is the first step in the PCB design process. A schematic consists of components and wires connected. The schematics capturing is designing the schematics by connecting the symbols of each component. To design the schematics the following process and steps are followed. Things that consider while doing schematics: 
 ### Segregating schematic sheets by function 

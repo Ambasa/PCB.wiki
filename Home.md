@@ -14,5 +14,11 @@ The easiest way to represent a physical connection between two pins is to draw a
 Comments are useful for reminding important information and this might help to minimize issues for a person who checks and study the captured schematic design. Comments also help to give basic information like the version, date, and author of the schematics.
 ### Footprint - Land Pattern
 A footprint is a collection of though-holes and/or surface-mount pads that match the terminal geometry of the physical part. A footprint can also have lines, shapes, and text that are collectively referred to as the silkscreen. A designer must include a footprint for every component used in the design.
-# PCB
+### Source of components symbol and footprint 
+1. Library of Altium designer and online websites like www.ultralibrarian.com www.snapeda.com www.octopart.com and so on.
+2. Customed made Symbol and footprint 
+In the process of schematics design the designer might find a component that is not available in the libraries and the internet, sometimes customers use a dedicated and unique component. In such kind of scenarios, the PCB designer needs to create a symbol and footprint manually for those specific components using the help of component DATASHEET. 
+
+![](Images/Addis_Arduino_Schematics.png)
+
 ### Using Altium Designer and Proteus
